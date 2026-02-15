@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ambulance Response Time Prediction</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    <span>🚑</span> Ambulance AI
+  </div>
+  <button onclick="openModal()">Login</button>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Ambulance Response Time Prediction</h1>
+    <p>
+      A machine learning based system to predict ambulance arrival time using
+      distance, traffic, weather, time, and availability.
+    </p>
+    <button onclick="openModal()">Get Started</button>
+  </div>
+</section>
+
+<!-- SIGN IN MODAL -->
+<div class="overlay" id="modal">
+  <div class="modal">
+    <div class="close-btn" onclick="closeModal()">×</div>
+
+    <div class="left">
+      <div class="logo">
+        <div class="logo-icon">🚑</div>
+        Ambulance AI
+      </div>
+      <h2>Predict Emergency Response Faster</h2>
+      <p>ML powered system for faster emergency planning.</p>
+    </div>
+
+    <div class="right">
+      <h1 id="formTitle">Sign up or log in</h1>
+      <p id="formSubtitle">Access the prediction dashboard</p>
+
+      <!-- PROVIDER BUTTONS -->
+      <div id="providerButtons">
+        <button class="auth-btn">Continue with Google</button>
+        <button class="auth-btn">Continue with Microsoft</button>
+        <button class="auth-btn">Continue with Phone</button>
+
+        <div class="divider">or</div>
+
+        <button class="auth-btn primary" onclick="showEmailForm()">
+          Continue with Email
+        </button>
+      </div>
+
+      <!-- EMAIL LOGIN FORM -->
+      <form id="emailForm" style="display:none;" onsubmit="login(event)">
+        <input type="email" placeholder="Email address" required />
+        <input type="password" placeholder="Password" required />
+
+        <div class="forgot">
+          <a href="#">Forgot password?</a>
+        </div>
+
+        <button class="auth-btn primary" type="submit">
+          Login
+        </button>
+
+        <p class="terms">
+          By continuing, you agree to our <br>
+          <a href="#">Terms of Service</a> and
+          <a href="#">Privacy Policy</a>
+        </p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

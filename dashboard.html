@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | Ambulance AI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    <span>🚑</span> Ambulance AI
+  </div>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<section class="dashboard">
+  <h1>Welcome to Dashboard</h1>
+  <p>Predict ambulance response times and manage emergency insights.</p>
+
+  <div class="card">
+    <h3>🚦 Predict Response Time</h3>
+    <p>Estimate ambulance arrival using traffic, weather & distance.</p>
+    <button onclick="window.location.href='predict.html'">
+      Start Prediction
+    </button>
+  </div>
+
+
+    <div class="card">
+      <h3>📊 Analytics</h3>
+      <p>View historical response times and performance metrics.</p>
+      <button>View Analytics</button>
+    </div>
+
+    <div class="card">
+      <h3>⚙ Settings</h3>
+      <p>Manage profile, preferences and system configurations.</p>
+      <button>Open Settings</button>
+    </div>
+  </div>
+</section>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
